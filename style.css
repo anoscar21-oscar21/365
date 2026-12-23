@@ -529,6 +529,14 @@ a.spec-tab{text-decoration:none;display:inline-flex;align-items:center}
 .note-box b{color:var(--navy)}
 .spec-table--band{min-width:760px}
 .spec-table--reach{min-width:680px}
+.spec-table--forklift{min-width:880px}
+.spec-table--large{min-width:1100px;font-size:12px}
+.spec-table--large thead th{padding:10px 7px;font-size:11.5px}
+.spec-table--large tbody td{padding:9px 6px}
+.spec-table--forklift thead th,.spec-table--large thead th{white-space:nowrap;vertical-align:middle}
+.spec-table tbody td.size{font-weight:800;color:var(--navy);white-space:nowrap}
+.spec-table tbody td.dash{color:#9AACBF}
+.spec-table tbody td.pr{font-weight:600;color:#233B59}
 .spec-table td.is-typo{color:#B45309;background:#FFF7E6 !important}
 .spec-table td .typo-mark{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:800;color:#B45309}
 .spec-table tbody td.l{text-align:left}
