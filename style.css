@@ -177,6 +177,7 @@ section[id],aside[id]{scroll-margin-top:96px}
 
 /* ---------- products (흰 카드 · 좌우 2단) ---------- */
 .product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.product-grid > .pcard:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc((100% - 22px)/2)}
 .pcard{display:grid;grid-template-columns:42% 1fr;min-height:250px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
 .pcard:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(16,55,110,.12);border-color:#B9D3F3}
 .pcard-media{position:relative;background:#EEF3FA;overflow:hidden;min-height:220px}
@@ -362,6 +363,7 @@ section[id],aside[id]{scroll-margin-top:96px}
   .head-desc br{display:none}
 
   .product-grid{grid-template-columns:1fr;gap:16px}
+  .product-grid > .pcard:last-child:nth-child(odd){width:100%}
   .pcard{grid-template-columns:44% 1fr;min-height:210px}
   .pcard-body{padding:18px 16px 56px}
   .pcard-body h3{font-size:17px}
