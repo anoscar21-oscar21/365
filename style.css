@@ -285,20 +285,11 @@ section[id],aside[id]{scroll-margin-top:96px}
 
 /* ---------- footer ---------- */
 .foot{background:#081B36;color:#9FB4D1;padding:52px 0 26px;font-size:13px}
-.foot-top{display:grid;grid-template-columns:1.15fr 1.25fr .6fr;gap:36px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.09)}
+.foot-top{padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.09)}
+.foot-brand{display:flex;align-items:center;gap:28px}
 .brand--foot{justify-self:start}
 .brand--foot .brand-word{color:#fff}
-.foot-tag{margin-top:12px;font-size:12.5px;line-height:1.7;color:#8AA2C1}
-.foot h4{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--amber);margin-bottom:12px}
-.foot-tel{font-size:25px;font-weight:900;letter-spacing:-.3px;color:#fff;text-decoration:none}
-.foot-cs-list{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:7px}
-.foot-cs-list li{display:flex;gap:10px;font-size:12.5px}
-.foot-cs-list span{width:52px;flex:none;color:#7B93B3}
-.foot-cs-list b{font-weight:600;color:#D7E3F5}
-.foot-cs-list a{color:#D7E3F5;text-decoration:none}
-.foot-menu ul{list-style:none;display:flex;flex-direction:column;gap:8px}
-.foot-menu a{color:#D7E3F5;text-decoration:none;font-size:13px}
-.foot-menu a:hover{color:var(--amber)}
+.foot-tag{margin-top:0;padding:2px 0 2px 28px;border-left:1px solid rgba(255,255,255,.14);font-size:12.5px;line-height:1.7;color:#8AA2C1}
 .foot-addr{font-style:normal;padding:20px 0 16px;border-bottom:1px solid rgba(255,255,255,.09);font-size:12px;line-height:1.9;color:#8AA2C1}
 .foot-addr b{color:#DBE6F6}
 .foot-addr a{color:#B9CDEA;text-decoration:none}
@@ -398,7 +389,9 @@ section[id],aside[id]{scroll-margin-top:96px}
   .cta-card-txt strong{font-size:17px}
 
   .foot{padding:40px 0 22px}
-  .foot-top{grid-template-columns:1fr;gap:24px;padding-bottom:22px}
+  .foot-top{padding-bottom:22px}
+  .foot-brand{flex-direction:column;align-items:flex-start;gap:12px}
+  .foot-tag{padding:0;border-left:0}
   .foot-addr{line-height:2;padding:16px 0 14px}
   .foot-bottom{flex-direction:column;align-items:flex-start;gap:10px}
 
