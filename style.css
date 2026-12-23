@@ -438,7 +438,7 @@ section[id],aside[id]{scroll-margin-top:96px}
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
   .hero-slide{transition:none}
-  .pcard,.pcard-media img,.quick-go,.cta-card,.case-row,.hero-btn{transition:none}
+  .pcard,.pcard-media img,.quick-go,.cta-card,.case-row,.hero-btn,.solid-pattern{transition:none}
 }
 
 /* =====================================================================
@@ -499,6 +499,20 @@ section[id],aside[id]{scroll-margin-top:96px}
 .pattern-code{width:56px;height:56px;border-radius:14px;background:linear-gradient(160deg,var(--navy),var(--blue));color:var(--amber);font-size:15px;font-weight:900;display:grid;place-items:center;flex:none;letter-spacing:.02em}
 .pattern-card h3{font-size:16px;font-weight:900;color:var(--navy)}
 .pattern-card p{margin-top:5px;font-size:13px;line-height:1.65;color:var(--muted)}
+
+/* ---------- SOLID pattern cards (타이어 사진 + 텍스트) ---------- */
+.solid-pattern-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.solid-pattern{flex:0 1 calc((100% - 44px)/3);min-width:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(9,32,68,.06);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.solid-pattern:hover{transform:translateY(-4px);border-color:#B9D3F3;box-shadow:0 22px 44px rgba(16,55,110,.12)}
+.solid-pattern-media{position:relative;background:linear-gradient(180deg,#FFFFFF 0%,#F5F9FF 100%);border-bottom:1px solid #E6EEF9;padding:12px 12px 0}
+.solid-pattern-media img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;display:block}
+.solid-pattern-code{position:absolute;top:14px;left:14px;z-index:1;background:linear-gradient(160deg,var(--navy),var(--blue));color:var(--amber);font-size:13px;font-weight:900;letter-spacing:.06em;padding:6px 11px;border-radius:9px;line-height:1}
+.solid-pattern-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.solid-pattern-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.solid-pattern-head h3{font-size:22px;font-weight:900;letter-spacing:.04em;color:var(--navy);line-height:1.1}
+.solid-pattern-chip{background:var(--amber-2);color:#B45309;border:1px solid #F7D9A6;font-size:11.5px;font-weight:800;padding:4px 9px;border-radius:999px;white-space:nowrap;line-height:1.2}
+.solid-pattern-role{font-size:12.5px;font-weight:800;color:var(--blue);letter-spacing:.01em}
+.solid-pattern-desc{font-size:13.5px;line-height:1.7;color:var(--muted)}
 
 .rel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .rel-card{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:#fff;transition:border-color .2s ease,transform .2s ease}
@@ -639,3 +653,13 @@ a.spec-tab{text-decoration:none;display:inline-flex;align-items:center}
 }
 .spec-table--band thead th,.spec-table--reach thead th{white-space:nowrap}
 .spec-dim .dim-list{max-width:460px}
+
+@media (max-width:960px){
+  .solid-pattern-grid{gap:18px}
+  .solid-pattern{flex-basis:calc((100% - 18px)/2)}
+}
+@media (max-width:600px){
+  .solid-pattern{flex-basis:100%}
+  .solid-pattern-body{padding:16px 18px 20px}
+  .solid-pattern-head h3{font-size:20px}
+}
