@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="21.5" fill="#124E9C"/>
+  <circle cx="24" cy="24" r="21.5" fill="none" stroke="#0B2447" stroke-width="5" stroke-dasharray="3.2 2.6"/>
+  <circle cx="24" cy="24" r="16.2" fill="none" stroke="#ffffff" stroke-width="1.4" opacity=".5"/>
+  <circle cx="24" cy="24" r="12.6" fill="#ffffff"/>
+  <text x="24" y="28.4" text-anchor="middle" font-size="11.4" font-weight="900" fill="#124E9C" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">365</text>
+</svg>
