@@ -89,6 +89,9 @@ section[id],aside[id]{scroll-margin-top:96px}
 .drawer-cs-t{font-size:11px;letter-spacing:.14em;color:var(--blue-2);font-weight:800}
 .drawer-cs-tel{display:block;font-size:20px;font-weight:900;color:var(--blue);text-decoration:none;margin:2px 0 4px;letter-spacing:-.3px}
 .drawer-cs a{color:var(--blue)}
+.drawer-cs-yt{margin-top:6px}
+.drawer-cs-yt a{display:inline-flex;align-items:center;gap:7px;font-weight:800;text-decoration:none}
+.yt-ico{flex:none}
 
 /* ---------- hero (투명 오버레이 · 1번 스튜디오 배너) ---------- */
 .hero{position:relative;background:#081428;overflow:hidden}
@@ -306,6 +309,10 @@ section[id],aside[id]{scroll-margin-top:96px}
 .foot-addr a{color:#B9CDEA;text-decoration:none}
 .foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;font-size:11.5px;color:#6F89AA}
 .top-link{display:inline-flex;align-items:center;gap:6px;color:#B9CDEA;text-decoration:none;font-weight:700}
+.foot-yt-row{margin-top:16px}
+.foot-yt{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#DBE6F6;font-size:12px;font-weight:700;line-height:1.4;text-decoration:none;transition:background .2s ease,border-color .2s ease}
+.foot-yt:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28)}
+.foot-yt b{color:#fff;font-weight:800}
 
 /* ---------- floating call (PC) & mobile bottom bar ---------- */
 .float-call{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:55;width:82px;padding:16px 6px 14px;border-radius:44px;display:none;flex-direction:column;align-items:center;gap:3px;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(180deg,#1D6FE2,#124E9C);border:2px solid rgba(255,255,255,.4);box-shadow:0 14px 34px rgba(10,40,90,.35);font-size:10px;line-height:1.25}
