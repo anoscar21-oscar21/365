@@ -705,3 +705,75 @@ a.spec-tab{text-decoration:none;display:inline-flex;align-items:center}
 @media (max-width:960px){
   .wheel-feat + .wheel-feat{margin-top:32px}
 }
+
+/* ---------- 지게차 통타이어 규격·FAQ 가이드 (2026-12-28) ---------- */
+.guide-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.guide-toc a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;border:1.5px solid #CFE0F5;background:#fff;color:var(--blue);font-size:13px;font-weight:800;text-decoration:none;transition:all .2s ease}
+.guide-toc a:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.page-hero .guide-hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.guide-btn-call{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,#FCD34D,#F59E0B);color:var(--navy);font-weight:900;font-size:15px;padding:13px 22px;border-radius:999px;text-decoration:none;box-shadow:0 12px 26px rgba(0,0,0,.25);transition:transform .2s ease}
+.guide-btn-call:hover{transform:translateY(-2px)}
+.guide-btn-ghost{display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,.46);background:rgba(255,255,255,.10);color:#fff;font-weight:800;font-size:14px;padding:12px 20px;border-radius:999px;text-decoration:none;transition:background .2s ease}
+.guide-btn-ghost:hover{background:rgba(255,255,255,.2)}
+.guide-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;box-shadow:0 14px 40px rgba(15,50,100,.06)}
+.guide-block + .guide-block{margin-top:20px}
+.guide-block h2{font-size:19px;font-weight:900;color:var(--navy);letter-spacing:-.3px}
+.guide-block h2 em{font-style:normal;color:var(--blue)}
+.guide-block h3{font-size:16px;font-weight:900;color:var(--navy);margin-top:24px}
+.guide-block p{margin-top:10px;font-size:14px;line-height:1.85;color:#42597A}
+.guide-block p b{color:var(--navy)}
+.guide-block .spec-block-sub{margin-top:6px;font-size:13.5px;color:#5C6E88;line-height:1.7}
+.guide-kicker{display:inline-block;margin-right:6px;padding:2px 8px;border-radius:999px;background:#EEF5FE;border:1px solid #D8E7FB;color:var(--blue);font-size:11px;font-weight:800;vertical-align:middle}
+.guide-lead{font-size:16px;font-weight:600;color:#26405F;line-height:1.85;padding-left:14px;border-left:4px solid var(--amber);margin:0 0 20px}
+.guide-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+.guide-cards--3{grid-template-columns:repeat(3,1fr)}
+.guide-card{background:#F5F9FF;border:1px solid #DCE9FA;border-radius:16px;padding:18px 18px 16px}
+.guide-card h3{margin:0;font-size:16.5px;font-weight:900;color:var(--navy);line-height:1.4}
+.guide-card h3 span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--blue);color:#fff;font-size:12px;font-weight:900;margin-right:7px;vertical-align:1px}
+.guide-card p{margin-top:8px;font-size:13.5px;line-height:1.75;color:var(--muted)}
+.guide-card ul{margin:8px 0 0 18px;font-size:13.5px;line-height:1.75;color:var(--muted)}
+.guide-card a{color:var(--blue);font-weight:700}
+.guide-list{margin:10px 0 0 18px;font-size:14px;line-height:1.85;color:#42597A}
+.guide-list b{color:var(--navy)}
+.spec-table.spec-table--guide{min-width:860px;font-size:13px}
+.spec-table--guide tbody td.l{text-align:left;padding-left:12px;white-space:normal;line-height:1.55;min-width:120px}
+.spec-table--guide td a{color:var(--blue);font-weight:700;text-decoration:none}
+.spec-table--guide td a:hover{text-decoration:underline}
+.faq-list{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.faq-item{background:#fff;border:1px solid #DCE9FA;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(15,50,100,.05)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:12px;padding:16px 18px;font-size:15px;font-weight:900;color:var(--navy);line-height:1.55}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::before{content:"Q";flex:none;width:24px;height:24px;border-radius:8px;background:var(--blue);color:#fff;font-size:12.5px;font-weight:900;display:grid;place-items:center;margin-top:1px}
+.faq-item summary::after{content:"+";margin-left:auto;flex:none;width:24px;height:24px;border-radius:50%;border:1px solid #CFE0F5;color:var(--blue);font-size:15px;font-weight:800;display:grid;place-items:center;line-height:1}
+.faq-item[open] summary{background:#F5F9FF}
+.faq-item[open] summary::after{content:"−";background:var(--blue);color:#fff;border-color:var(--blue)}
+.faq-a{padding:14px 18px 18px 54px;font-size:14px;line-height:1.85;color:#42597A;border-top:1px solid #E8F0FA}
+.faq-a b{color:var(--navy)}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.video-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.video-card:hover{transform:translateY(-3px);border-color:#9FC3F0;box-shadow:0 16px 34px rgba(16,55,110,.10)}
+.video-thumb{position:relative;aspect-ratio:16/9;background:#0B2447;overflow:hidden}
+.video-thumb img{width:100%;height:100%;object-fit:cover}
+.video-play{position:absolute;inset:0;display:grid;place-items:center}
+.video-play span{width:52px;height:52px;border-radius:50%;background:rgba(255,0,0,.92);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.video-body{padding:14px 16px 16px}
+.video-body small{display:block;font-size:11.5px;font-weight:800;color:var(--blue-2);letter-spacing:.04em}
+.video-body strong{display:block;margin-top:4px;font-size:14.5px;font-weight:800;color:var(--navy);line-height:1.5}
+.guide-band{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:26px;padding:24px 26px;border-radius:20px;background:linear-gradient(120deg,var(--navy) 0%,#15407A 100%);color:#fff}
+.guide-band-kicker{font-size:11.5px;letter-spacing:.16em;font-weight:800;color:var(--amber)}
+.guide-band h3{margin-top:6px;font-size:21px;font-weight:900;letter-spacing:-.5px;line-height:1.35;word-break:keep-all}
+.guide-band p{margin-top:6px;font-size:13.5px;line-height:1.7;color:#C4D6EF}
+.guide-band .btn-solid{flex:none;background:var(--amber);color:var(--navy);padding:14px 22px;border-radius:999px}
+.guide-band .btn-solid:hover{background:#FCD34D}
+.foot-guide-row{margin-top:10px}
+.foot-guide{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#DBE6F6;font-size:12px;font-weight:700;line-height:1.4;text-decoration:none;transition:background .2s ease,border-color .2s ease}
+.foot-guide:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28)}
+@media (max-width:960px){
+  .guide-cards,.guide-cards--3{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:1fr}
+  .guide-block{padding:18px 14px 16px}
+  .guide-band{flex-direction:column;align-items:flex-start;gap:16px;padding:20px 18px}
+  .faq-item summary{font-size:14.5px;padding:14px 14px}
+  .faq-a{padding:13px 14px 16px 50px}
+  .page-hero .guide-hero-actions{gap:8px}
+}
