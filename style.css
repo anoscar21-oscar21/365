@@ -798,6 +798,7 @@ a.spec-tab{text-decoration:none;display:inline-flex;align-items:center}
 .notice-band-no svg{flex:none;color:#D92D20}
 .contact-notice{display:flex;align-items:flex-start;gap:8px;margin:16px 0 0;padding:11px 14px;border-radius:12px;background:var(--amber-2);border:1px solid rgba(245,158,11,.6);color:var(--navy);font-size:14px;font-weight:800;line-height:1.5;letter-spacing:-.2px;word-break:keep-all}
 .contact-notice svg{flex:none;margin-top:2px;color:#D92D20}
+.contact-notice-sub{display:inline}
 .contact-card .contact-notice + .btn-row{margin-top:14px}
 
 @media (max-width:960px){
@@ -813,6 +814,7 @@ a.spec-tab{text-decoration:none;display:inline-flex;align-items:center}
   .notice-band-txt strong{font-size:15px}
   .notice-band-no{font-size:13px;padding:4px 11px 4px 8px}
   .contact-notice{font-size:13px;padding:10px 12px}
+  .contact-notice-sub{display:block}
 }
 @media (max-width:360px){
   .notice-band-txt strong{font-size:14px}
